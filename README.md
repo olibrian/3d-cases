@@ -1,25 +1,37 @@
 # 3D-gedruckte Gehäuse
 
-Parametrische OpenSCAD-Modelle und Spezifikationen für zwei 3D-druckbare
+Parametrische OpenSCAD-Modelle und Spezifikationen für 3D-druckbare
 Elektronikgehäuse. Maße und Passungen sind in Millimetern angegeben.
 
 ## Projekte
 
 ### NiceMCU32S-DEV_2.8IPS mit 2,8"-Touchscreen
 
-- [`iot-screen.scad`](iot-screen.scad): parametrisches Modell für Bodenwanne
+<img src="models/iot-screen/iot-screen-preview.png" alt="NiceMCU32S-Gehaeuse" width="300">
+
+- [`iot-screen.scad`](models/iot-screen/iot-screen.scad): parametrisches Modell für Bodenwanne
   und Deckel; `part` kann auf `both`, `base` oder `lid` gesetzt werden.
-- [`iot-screen-spec.md`](iot-screen-spec.md): Hardwaremaße, Anforderungen,
+- [`iot-screen-spec.md`](models/iot-screen/iot-screen-spec.md): Hardwaremaße, Anforderungen,
   Toleranzen und Druckhinweise.
-- [`iot-screen.stl`](iot-screen.stl): vorgerenderter STL-Export.
+- [`iot-screen.stl`](models/iot-screen/iot-screen.stl): vorgerenderter STL-Export.
 
 ### Raspberry-Pi-Gehäuse mit Zusatzraum
 
-- [`raspi-case.scad`](raspi-case.scad): parametrisches Modell für Bodenwanne
+<img src="models/raspi-case/raspi-case-preview.png" alt="Raspberry-Pi-Gehause" width="300">
+
+- [`raspi-case.scad`](models/raspi-case/raspi-case.scad): parametrisches Modell für Bodenwanne
   und Deckel; `part` kann auf `both`, `base` oder `lid` gesetzt werden.
-- [`raspi-case-spec.md`](raspi-case-spec.md): Hardwaremaße, Anforderungen,
+- [`raspi-case-spec.md`](models/raspi-case/raspi-case-spec.md): Hardwaremaße, Anforderungen,
   Toleranzen und Druckhinweise.
-- [`raspi-case.stl`](raspi-case.stl): vorgerenderter STL-Export.
+- [`raspi-case.stl`](models/raspi-case/raspi-case.stl): vorgerenderter STL-Export.
+
+### OpenDTU-Gehäuse
+
+<img src="models/opendtu/opendtu-preview.png" alt="OpenDTU-Gehause" width="300">
+
+- [`opendtu.scad`](models/opendtu/opendtu.scad): erstes parametrisches OpenDTU-Modell.
+- [`opendtu2.scad`](models/opendtu/opendtu2.scad): Variante des OpenDTU-Modells.
+- [`opendtu.stl`](models/opendtu/opendtu.stl): vorgerenderter STL-Export.
 
 ## STL-Dateien selbst erzeugen
 
